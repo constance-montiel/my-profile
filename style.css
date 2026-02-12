@@ -1,0 +1,92 @@
+body {
+	background-color: #F9DFDF;
+	font-family: Courier;
+	color: rgb(50;50;50);
+	font-size: 16px;
+}
+
+h1  {
+  font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h2 {
+	font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+	color: #808080;
+	font-size: 24px;
+
+}
+
+a {
+	text-decoration: none;
+	color: grey;
+}
+a:hover {
+	color: #800020;
+}
+.img-circle { 
+    border-radius: 50px;
+	height: 90px;
+	width: 90px;
+	margin: 0px auto;
+	
+ }
+
+ .container {
+ 	width: 700px;
+ 	margin: 40px auto;
+ }
+
+ .card-white {
+ 	     background: white;
+         padding: 60px;
+         margin: 50px;
+         box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+         border-radius: 6px;
+         border-top: 1px solid rgba(255, 99, 71, 0.4);
+         width: 300px;
+         margin: 60px auto;
+         text-align: center;
+ }
+
+ .button-pink {
+ 	      background-color: #F9DFDF;
+ 	      padding: 10px 10px;
+ 	      border-radius: 6px;
+ }
+
+ .list-inline {
+ 	       list-style: none;
+ 	       padding-left: 0px;	       
+ }
+
+.list-inline li {
+	        display: inline;
+	        padding: 10px;
+}
+
+.list-inline i {
+	font-size: 40px;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
+
+  @media (max-width: 760px) {
+ 	   .container {
+ 		width: 600px;
+ 	 }
+
+ @media (max-width: 500px) {
+ 	   .container {
+ 		width: 400px;
+ 	 }
+ }
+
+
